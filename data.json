@@ -4,17 +4,17 @@
     "is_online": true,
     "status": "Ready",
     "litter_level": 90.0,
-    "waste_level": 51,
-    "cycle_count": 3100,
-    "last_seen": "2026-12-22 01:57:03+00:00",
-    "generated_at": "04:36:44 22/12/2026"
+    "waste_level": 49,
+    "cycle_count": 3102,
+    "last_seen": "2026-12-22 11:23:38+00:00",
+    "generated_at": "12:14:13 22/12/2026"
   },
   "pet_profiles": [
     {
       "name": "Shiv",
       "age": 3,
       "latest_weight": 7.01,
-      "profile_pic": "https://whisker-prod-pet-profile-images.s3.amazonaws.com/2176176/PET-4c4c04fb-86df-46c6-990a-42401ad0df26/1756548592?AWSAccessKeyId=ASIAVARDNPJDKT5WNTT5&Signature=b7MMJ8SoQ%2BXp9ODZYw3njp6Rsgk%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEF0aCXVzLWVhc3QtMSJHMEUCIQDoqRexe3XYVvksd90sA7hpG23ClVEEc606%2BjQajbsoTAIgHtaHjS0RbcZa7EpzcTcO7UtedwKDy%2FoWTSTlP5Zn7v0qvQQIJhAEGgwzNDQ3NDU0MDkwOTQiDIGkIxDPV7uWnTmPmyqaBBFVQUjQ1w6EKzaxWP4k432XX6lwT2T%2F1Xdy2K6KxldOAOgr0xWow2qshm%2F8z2ju%2BtbK%2F2zUGN1CbCvxwbphsOkFLwjW8w9F%2BBGPJWHEnaLFbavOgvTinSs2TbA1TsWtHbcVuDr1tPcdiOzaB4nSrwFz5CYOmf3itnF74zAEi10LhCoYqVx5fgKZzrjVulzJPDLbi%2B4Hxh5FNTpyYuXB8AVFUmvOvjx51amqwoRu%2FXICl7qD86%2BaJ8VES4ioHZUB0fkcraf6p%2FcxCEz9G3XdTSUbNE7muAlrlyR8NlzoAhU3wAE4MHtudIvSdltYQU5IJ1sZH58EaSppR4XBPCTMPUW9cKSHorvIY6z8gXmUp8VLn9eZa2Zhn13sYkvSVXGDf%2FPbqPWyp6PrKwqrygQolMQwhRu6DKmlVvnuTX4WS3pqbJrWDdgOuWVUpIRMzK7RNXG3SQhKI%2F7MBVu8e7xF6VHCQlmH39jrCobvG2B8ANVSMnqRh3TtTCRqAcKBBrh48PKoECzYt7Nl0zEvzPXAMmMFDikj%2Bx%2B%2BuliR6t63czPWce7M0cMwVCU2dwSNd1%2FbphgPv39rW4p0dYB8syOx%2FrFQFLrZgX3faQ%2B0VkVkdDAAhAu6456KajxAynt65yZg08LSKVOppsjFmNMa6KsVYnhN70uodl83ivt3iQDkO8%2B8FjTfdfJS9EuDl72HfvBCRysjRlsovF3mFyYwq%2Fqn2QY6kwFFPTO%2BGFzbN%2F8T9%2FFNcExehekv12n1%2F0RCcnT5iM%2FAZZCQy5TUxlNl%2BDQK6Qal8DqRwrwKr2bWRT8RUc%2FyAub%2FRwjAHpq1DtCjQuJYKilrlkzJCq4330iUJD9kTUD4DFrdTit12vIqdDfHSw9QEb4GRU0lQ%2FGJbYWsSONf%2BN7gKUp6Q339L6pc8A9%2FQq5aSNYVEf0%3D&Expires=1797917803",
+      "profile_pic": "https://whisker-prod-pet-profile-images.s3.amazonaws.com/2176176/PET-4c4c04fb-86df-46c6-990a-42401ad0df26/1756548592?AWSAccessKeyId=ASIAVARDNPJDAWZK73TC&Signature=C5z0LEQ4OhXIDOmyj68LITkzVoQ%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJIMEYCIQCO8LErDagsxIJv9sNotO6w6jzqIPRzwZSH1MpyoSinygIhAOJo6ms2%2BGrqiAlggLTqBlqNQQeijxpeELb3ExKZQo82Kr0ECC0QBBoMMzQ0NzQ1NDA5MDk0IgwS7ch3aablCRaCMBIqmgRNv%2FtilgbDOSC1PIa7WaZNoymzlNeOOZISfnup55TE7%2BgA86V5%2F6RuzAA9sn28RSgpfzsLEgwJefEGvwdNpoYVY0bQcqg8nhfvpb2UKpCNa6Eh6kxUdfcu2muoR5%2BmDkTaYzfBxNk4RIzfEQ5u1%2F%2B9%2FVJ32i42c8O4WSnR%2BJ8GMGGcOPBR%2F5ii2nctiQPgzG2BEYM%2B1tFH3F5Ig3vaeBN5NYX7fV2N%2BfsuQSBIApl38wxUasoTK2oWxNuHo0vYJ%2FR7gU%2Bp%2FRgeTif%2BHliuS84PiQBir7jENyJv9sxeukkpsY5gFlVY6vxP9on9UEED9Y5UB7JCUj2h%2B5PVU3MI8m5Gjxt7wheCX29TEGoFGxWRyDKP0wFmqczrz9N%2FgAIXpdcnvYRhFnQLYEAIi2%2FfDZ6dM%2BdFif%2F0paBWu9eb6w4NSsAUAcTrsBOeEOB16qX%2FQ31G8faCnW7k4j50M99Wzv4umJx6zMISEzK2zfaS9jhOnmDKqFaKA765L5FjLclme%2BODexE%2BingwFeB%2FGIXundPZ9ltpmhKzZcw1tFQpl5uOLHm1j55a%2FZsOQi8T9oOVMEhEp7LQjGU9%2BZH1jfvpM82xGRInGHNoO59EWkqlhQZoqZ4xiewb%2FmMS7KTRoCtZWaG7CtYZKobA4PwhtgCcN%2ByK10ca24rXCNr99WKo0Si35WLImyf0jz%2B5I5VV54tj7lUZadUvg3HNudG0MPbIqdkGOpIByJoA5qC8L9dECsyG8KVCr%2F39MnV77AdZKMfrQfwDMZ%2BHL9WCWlIxHQ0R7vboNh4rPG1T2d3DgYdz%2BVXUjHWqniHc8oeXkCnKaPomWnnOOlndMdKg9DwgU53yrYHyNOEY5KDiM9N6%2FjEh2nzul9669SLQIc%2B%2B6x0JRtP%2F66icYgQ7vs3dGN7lR5O0KyIyLwxF17E%3D&Expires=1797945253",
       "last_visit": "2026-12-22T01:46:54",
       "visits_today": 1,
       "visits_yesterday": 5,
@@ -2229,10 +2229,10 @@
     {
       "name": "Baby",
       "age": 3,
-      "latest_weight": 3.27,
-      "profile_pic": "https://whisker-prod-pet-profile-images.s3.amazonaws.com/2176176/PET-79c4db6a-ca44-4d10-9477-932641cb6150/1733866155?AWSAccessKeyId=ASIAVARDNPJDKT5WNTT5&Signature=Z7TqmozyWxf6A1Eyz0%2B9i%2FqFo5g%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEF0aCXVzLWVhc3QtMSJHMEUCIQDoqRexe3XYVvksd90sA7hpG23ClVEEc606%2BjQajbsoTAIgHtaHjS0RbcZa7EpzcTcO7UtedwKDy%2FoWTSTlP5Zn7v0qvQQIJhAEGgwzNDQ3NDU0MDkwOTQiDIGkIxDPV7uWnTmPmyqaBBFVQUjQ1w6EKzaxWP4k432XX6lwT2T%2F1Xdy2K6KxldOAOgr0xWow2qshm%2F8z2ju%2BtbK%2F2zUGN1CbCvxwbphsOkFLwjW8w9F%2BBGPJWHEnaLFbavOgvTinSs2TbA1TsWtHbcVuDr1tPcdiOzaB4nSrwFz5CYOmf3itnF74zAEi10LhCoYqVx5fgKZzrjVulzJPDLbi%2B4Hxh5FNTpyYuXB8AVFUmvOvjx51amqwoRu%2FXICl7qD86%2BaJ8VES4ioHZUB0fkcraf6p%2FcxCEz9G3XdTSUbNE7muAlrlyR8NlzoAhU3wAE4MHtudIvSdltYQU5IJ1sZH58EaSppR4XBPCTMPUW9cKSHorvIY6z8gXmUp8VLn9eZa2Zhn13sYkvSVXGDf%2FPbqPWyp6PrKwqrygQolMQwhRu6DKmlVvnuTX4WS3pqbJrWDdgOuWVUpIRMzK7RNXG3SQhKI%2F7MBVu8e7xF6VHCQlmH39jrCobvG2B8ANVSMnqRh3TtTCRqAcKBBrh48PKoECzYt7Nl0zEvzPXAMmMFDikj%2Bx%2B%2BuliR6t63czPWce7M0cMwVCU2dwSNd1%2FbphgPv39rW4p0dYB8syOx%2FrFQFLrZgX3faQ%2B0VkVkdDAAhAu6456KajxAynt65yZg08LSKVOppsjFmNMa6KsVYnhN70uodl83ivt3iQDkO8%2B8FjTfdfJS9EuDl72HfvBCRysjRlsovF3mFyYwq%2Fqn2QY6kwFFPTO%2BGFzbN%2F8T9%2FFNcExehekv12n1%2F0RCcnT5iM%2FAZZCQy5TUxlNl%2BDQK6Qal8DqRwrwKr2bWRT8RUc%2FyAub%2FRwjAHpq1DtCjQuJYKilrlkzJCq4330iUJD9kTUD4DFrdTit12vIqdDfHSw9QEb4GRU0lQ%2FGJbYWsSONf%2BN7gKUp6Q339L6pc8A9%2FQq5aSNYVEf0%3D&Expires=1797917804",
-      "last_visit": "2026-12-22T01:39:15",
-      "visits_today": 1,
+      "latest_weight": 3.29,
+      "profile_pic": "https://whisker-prod-pet-profile-images.s3.amazonaws.com/2176176/PET-79c4db6a-ca44-4d10-9477-932641cb6150/1733866155?AWSAccessKeyId=ASIAVARDNPJDAWZK73TC&Signature=Iyw5VBsZs%2Bg7AqV9GQmD4loqIXs%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJIMEYCIQCO8LErDagsxIJv9sNotO6w6jzqIPRzwZSH1MpyoSinygIhAOJo6ms2%2BGrqiAlggLTqBlqNQQeijxpeELb3ExKZQo82Kr0ECC0QBBoMMzQ0NzQ1NDA5MDk0IgwS7ch3aablCRaCMBIqmgRNv%2FtilgbDOSC1PIa7WaZNoymzlNeOOZISfnup55TE7%2BgA86V5%2F6RuzAA9sn28RSgpfzsLEgwJefEGvwdNpoYVY0bQcqg8nhfvpb2UKpCNa6Eh6kxUdfcu2muoR5%2BmDkTaYzfBxNk4RIzfEQ5u1%2F%2B9%2FVJ32i42c8O4WSnR%2BJ8GMGGcOPBR%2F5ii2nctiQPgzG2BEYM%2B1tFH3F5Ig3vaeBN5NYX7fV2N%2BfsuQSBIApl38wxUasoTK2oWxNuHo0vYJ%2FR7gU%2Bp%2FRgeTif%2BHliuS84PiQBir7jENyJv9sxeukkpsY5gFlVY6vxP9on9UEED9Y5UB7JCUj2h%2B5PVU3MI8m5Gjxt7wheCX29TEGoFGxWRyDKP0wFmqczrz9N%2FgAIXpdcnvYRhFnQLYEAIi2%2FfDZ6dM%2BdFif%2F0paBWu9eb6w4NSsAUAcTrsBOeEOB16qX%2FQ31G8faCnW7k4j50M99Wzv4umJx6zMISEzK2zfaS9jhOnmDKqFaKA765L5FjLclme%2BODexE%2BingwFeB%2FGIXundPZ9ltpmhKzZcw1tFQpl5uOLHm1j55a%2FZsOQi8T9oOVMEhEp7LQjGU9%2BZH1jfvpM82xGRInGHNoO59EWkqlhQZoqZ4xiewb%2FmMS7KTRoCtZWaG7CtYZKobA4PwhtgCcN%2ByK10ca24rXCNr99WKo0Si35WLImyf0jz%2B5I5VV54tj7lUZadUvg3HNudG0MPbIqdkGOpIByJoA5qC8L9dECsyG8KVCr%2F39MnV77AdZKMfrQfwDMZ%2BHL9WCWlIxHQ0R7vboNh4rPG1T2d3DgYdz%2BVXUjHWqniHc8oeXkCnKaPomWnnOOlndMdKg9DwgU53yrYHyNOEY5KDiM9N6%2FjEh2nzul9669SLQIc%2B%2B6x0JRtP%2F66icYgQ7vs3dGN7lR5O0KyIyLwxF17E%3D&Expires=1797945253",
+      "last_visit": "2026-12-22T11:13:30",
+      "visits_today": 3,
       "visits_yesterday": 5,
       "avg_visits": 3.5,
       "history": [
@@ -4667,6 +4667,14 @@
         {
           "timestamp": "2026-12-22T01:39:15",
           "weight": 3.27
+        },
+        {
+          "timestamp": "2026-12-22T10:58:45",
+          "weight": 3.28
+        },
+        {
+          "timestamp": "2026-12-22T11:13:30",
+          "weight": 3.29
         }
       ]
     }
